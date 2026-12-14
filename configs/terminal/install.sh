@@ -80,6 +80,12 @@ else
   echo "warning: $SCRIPT_DIR/starship.toml not found; skipping Starship config." >&2
 fi
 
+# An empty ~/.hushlogin suppresses the "Last login" banner on shell start.
+if [ ! -f "$HOME/.hushlogin" ]; then
+  : > "$HOME/.hushlogin"
+  echo "Created $HOME/.hushlogin"
+fi
+
 if [ -f "$ZSHRC" ] && grep -q 'starship init zsh' "$ZSHRC"; then
   echo "Starship already initialized in $ZSHRC"
 else

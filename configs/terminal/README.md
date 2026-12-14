@@ -13,7 +13,8 @@ The script:
 - installs Ghostty (`brew install --cask ghostty`) and Starship (`brew install starship`) when missing,
 - deploys [ghostty.conf](ghostty.conf) to `~/Library/Application Support/com.mitchellh.ghostty/config.ghostty`,
 - deploys [starship.toml](starship.toml) to `${XDG_CONFIG_HOME:-$HOME/.config}/starship.toml`,
-- appends `eval "$(starship init zsh)"` to `.zshrc` when it is not there yet.
+- appends `eval "$(starship init zsh)"` to `.zshrc` when it is not there yet,
+- creates an empty `~/.hushlogin` to suppress the "Last login" banner.
 
 It exits with an error only for real failures (non-macOS, missing Homebrew, failed install), never because a config file is missing.
 
