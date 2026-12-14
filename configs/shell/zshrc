@@ -1,0 +1,93 @@
+# Zsh settings
+setopt AUTO_CD
+
+# FNM
+if command -v fnm >/dev/null 2>&1; then
+  eval "$(fnm env --use-on-cd)"
+fi
+
+# Git aliases
+alias g='git'
+alias gs='git status'
+alias gss='git status --short'
+
+alias ga='git add'
+alias gaa='git add -A'
+
+alias gc='git commit'
+alias gca='git add -A && git commit'
+alias gcaan='git add -A && git commit --amend --no-edit'
+
+alias glg='git log'
+alias glo='git log --oneline'
+
+alias gd='git diff'
+alias gds='git diff --staged'
+
+alias gb='git branch'
+alias gba='git branch -a'
+alias gbd='git branch -d'
+alias gbD='git branch -D'
+
+alias gco='git checkout'
+alias gcb='git switch -c'
+alias gsw='git switch'
+alias gswc='git switch -c'
+
+alias gf='git fetch'
+alias gfa='git fetch --all'
+
+alias ggp='git push'
+alias ggpp='git pull'
+
+alias gpl='git pull'
+
+alias gst='git stash'
+alias gstp='git stash pop'
+alias gstl='git stash list'
+
+alias grh='git reset HEAD'
+alias grhh='git reset HEAD --hard'
+
+alias gr='git remote'
+alias grv='git remote -v'
+
+alias gcp='git cherry-pick'
+
+alias grb='git rebase'
+alias grbi='git rebase -i'
+alias grbc='git rebase --continue'
+alias grba='git rebase --abort'
+
+alias gm='git merge'
+alias gma='git merge --abort'
+
+# Checkout default branch (main or master)
+gcm() {
+    if git show-ref --verify --quiet refs/heads/main; then
+        git switch main
+    elif git show-ref --verify --quiet refs/heads/master; then
+        git switch master
+    else
+        echo "Neither 'main' nor 'master' branch exists."
+        return 1
+    fi
+}
+
+# Zsh plugins
+if command -v brew >/dev/null 2>&1; then
+    BREW_PREFIX="$(brew --prefix)"
+
+    if [ -f "$BREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh" ]; then
+        source "$BREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
+    fi
+
+    if [ -f "$BREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]; then
+        source "$BREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+    fi
+fi
+
+# Starship
+if command -v starship >/dev/null 2>&1; then
+    eval "$(starship init zsh)"
+fi

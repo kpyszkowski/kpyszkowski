@@ -9,3 +9,5 @@ SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 
 sh "$SCRIPT_DIR/configs/vscode/install.sh" "$@"
 sh "$SCRIPT_DIR/configs/terminal/install.sh" "$@"
+sh "$SCRIPT_DIR/configs/shell/install.sh" "$@"
+sh "$SCRIPT_DIR/configs/fonts/install.sh" "$@"

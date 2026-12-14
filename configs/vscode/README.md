@@ -60,8 +60,8 @@ The install script copies the [settings file](settings.jsonc) to the local setti
 
 ## Fonts
 
-Settings include Fira Code as the UI and Editor font:
+Settings include FiraCode Nerd Font as the UI and Editor font. `configs/fonts/install.sh` installs it, or manually:
 
 ```sh
-brew install --cask font-fira-code
+brew install --cask font-fira-code-nerd-font
 ```

@@ -66,6 +66,8 @@ I am an Software Engineer passionate about crafting innovative and efficient sol
 
   - [Visual Studio Code](/configs/vscode)
   - [Terminal (Ghostty + Starship)](/configs/terminal)
+  - [Shell (zsh)](/configs/shell)
+  - [Fonts](/configs/fonts)
 
   Run everything with `sh setup.sh` (add `--backup` to keep timestamped copies of overwritten files).
 </details>
