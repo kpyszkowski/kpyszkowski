@@ -1,81 +1,140 @@
 {
-    // Appearence
-    "workbench.colorTheme": "One Dark Pro Night Flat",
-    "workbench.iconTheme": "material-icon-theme",
-    "editor.fontFamily": "'Fira Code'",
-    "editor.fontLigatures": true,
-    "editor.fontSize": 14,
-    "terminal.integrated.fontFamily": "MesloLGS Nerd Font Mono",
-    "terminal.integrated.fontSize": 14,
-    "apc.font.family": "Fira Code",
-    "apc.monospace.font.family": "Fira Code",
-    "apc.activityBar": {
-      "position": "bottom",
-      "size": 42,
-      "itemSize": 36,
-      "itemMargin": 8
+  // ============================================================
+  // Appearance
+  // ============================================================
+
+  "workbench.colorTheme": "One Dark Pro Night Flat",
+  "workbench.iconTheme": "material-icon-theme",
+
+  "editor.fontFamily": "'FiraCode Nerd Font'",
+
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+
+  "terminal.integrated.fontFamily": "'FiraCode Nerd Font Mono'",
+  "terminal.integrated.fontSize": 14,
+
+  // Custom UI Style
+  "custom-ui-style.font.sansSerif": "FiraCode Nerd Font",
+  "custom-ui-style.font.monospace": "FiraCode Nerd Font",
+
+  "custom-ui-style.electron": {
+    "titleBarStyle": "hiddenInset",
+  },
+
+  "custom-ui-style.stylesheet": {
+    ".monaco-workbench:not(.fullscreen) .tabs-and-actions-container::before": {
+      "content": "\"\"",
+      "position": "fixed",
+      "inset": "0",
+      "width": "72px",
+      "height": "36px",
+      "-webkit-app-region": "drag",
+      "pointer-events": "none",
+      "z-index": "9999",
     },
-    "apc.electron": {
-      "titleBarStyle": "hiddenInset",
-      "trafficLightPosition": {
-        "x": 16,
-        "y": 14
-      }
+    ".monaco-workbench:not(.fullscreen) .tabs-and-actions-container": {
+      "padding-left": "72px !important",
     },
-    "apc.menubar.compact": false,
-    "workbench.sideBar.location": "right",
-    "workbench.statusBar.visible": false,
-    "editor.rulers": [80],
-    "window.customTitleBarVisibility": "never",
-    "window.titleBarStyle": "native",
-    "apc.header": {
-      "height": 36,
-      "fontSize": 12
+    ".sidebar .footer .actions-container > .action-item": {
+      "padding": "0 12px !important",
     },
-    "editor.cursorBlinking": "expand",
-    "editor.cursorSmoothCaretAnimation": "on",
-    "workbench.tree.indent": 24,
-    "workbench.productIconTheme": "feather-vscode",
-    "workbench.colorCustomizations": {
-      "gitblame.inlineMessage": "#FFF3"
+    ".sidebar .footer .actions-container > .action-item > .action-label::before": {
+      "position": "relative !important",
+      "left": "0 !important",
     },
-    "window.zoomLevel": 1,
-    "material-icon-theme.hidesExplorerArrows": true,
-    "material-icon-theme.activeIconPack": "none",
-  
-    // Behavior
-    "editor.defaultFormatter": "dbaeumer.vscode-eslint",
-    "editor.formatOnSave": true,
-    "editor.formatOnSaveMode": "file",
-    "editor.codeActionsOnSave": {
-      "source.fixAll.eslint": "explicit",
-    },
-    "explorer.confirmDelete": false,
-    "explorer.confirmDragAndDrop": false,
-    "workbench.editor.limit.enabled": true,
-    "workbench.editor.limit.value": 4,
-    "update.mode": "manual",
-    "workbench.editor.limit.perEditorGroup": true,
-    "workbench.editor.enablePreviewFromCodeNavigation": true,
-    "explorer.confirmPasteNative": false,
-    "workbench.editor.enablePreview": false,
-    "gitblame.inlineMessageEnabled": true,
-    "gitblame.inlineMessageNoCommit": "",
-    "gitblame.inlineMessageFormat": "${author.name} (${time.ago}) - ${commit.summary}",
-    "explorer.compactFolders": false,
-    "window.confirmBeforeClose": "keyboardOnly",
-    "files.autoSave": "onFocusChange",
-  
-    // Tooling
-    "typescript.enablePromptUseWorkspaceTsdk": true,
-    "typescript.tsdk": "node_modules/typescript/lib",
-    "typescript.updateImportsOnFileMove.enabled": "always",
-    "svg.preview.mode": "img",
-    "typescript.preferences.jsxAttributeCompletionStyle": "auto",
-    "git.confirmSync": false,
-    "markdownlint.run": "onSave",
-    "markdown.validate.enabled": true,
-    "security.workspace.trust.untrustedFiles": "open",
-    "json.format.enable": false,
-  }
-  
+  },
+
+  "workbench.sideBar.location": "right",
+  "workbench.statusBar.visible": false,
+
+  "editor.rulers": [80],
+  "window.titleBarStyle": "native",
+
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+
+  "workbench.tree.indent": 24,
+  "workbench.productIconTheme": "feather-vscode",
+
+  "workbench.colorCustomizations": {
+    "gitblame.inlineMessage": "#FFF3",
+  },
+
+  "window.zoomLevel": 1,
+
+  "material-icon-theme.hidesExplorerArrows": true,
+  "material-icon-theme.activeIconPack": "none",
+
+  // ============================================================
+  // Behavior
+  // ============================================================
+
+  "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+  },
+
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 4,
+  "workbench.editor.limit.perEditorGroup": true,
+
+  "update.mode": "manual",
+
+  "workbench.editor.enablePreviewFromCodeNavigation": true,
+  "explorer.confirmPasteNative": false,
+  "workbench.editor.enablePreview": false,
+
+  "gitblame.inlineMessageEnabled": true,
+  "gitblame.inlineMessageNoCommit": "",
+  "gitblame.inlineMessageFormat": "${author.name} (${time.ago}) - ${commit.summary}",
+
+  "explorer.compactFolders": false,
+
+  "files.autoSave": "onFocusChange",
+
+  // ============================================================
+  // TypeScript
+  // ============================================================
+
+  "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "js/ts.preferences.jsxAttributeCompletionStyle": "auto",
+
+  // ============================================================
+  // Tooling
+  // ============================================================
+
+  "svg.preview.mode": "img",
+
+  "git.confirmSync": false,
+
+  "markdownlint.run": "onSave",
+  "markdown.validate.enabled": true,
+
+  "security.workspace.trust.untrustedFiles": "open",
+
+  "json.format.enable": false,
+  "workbench.activityBar.location": "bottom",
+  "window.customTitleBarVisibility": "never",
+  "workbench.experimental.modernUI": false,
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "workbench.browser.openLocalhostLinks": false,
+  "chat.tools.terminal.autoApprove": {
+    "pnpm": true,
+  },
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+}
