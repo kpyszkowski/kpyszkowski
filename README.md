@@ -68,6 +68,7 @@ I am an Software Engineer passionate about crafting innovative and efficient sol
   - [Terminal (Ghostty + Starship)](/configs/terminal)
   - [Shell (zsh)](/configs/shell)
   - [Fonts](/configs/fonts)
+  - [Keyboard remaps](/configs/keyboard)
 
   Run everything with `sh setup.sh` (add `--backup` to keep timestamped copies of overwritten files).
 </details>
