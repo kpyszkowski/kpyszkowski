@@ -70,7 +70,13 @@ I am an Software Engineer passionate about crafting innovative and efficient sol
   - [Fonts](/configs/fonts)
   - [Keyboard remaps](/configs/keyboard)
 
-  Run everything with `sh setup.sh` (add `--backup` to keep timestamped copies of overwritten files).
+  On a new machine, no clone needed:
+
+  ```sh
+  curl -fsSL https://raw.githubusercontent.com/kpyszkowski/kpyszkowski/main/bootstrap.sh | sh
+  ```
+
+  Or from a checkout, run everything with `sh setup.sh` (add `--backup` to keep timestamped copies of overwritten files).
 </details>
 
 <details>
